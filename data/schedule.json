@@ -1,0 +1,150 @@
+{
+  "dailyFocus": [
+    { "day": "domingo", "label": "Domingo", "focus": "Revisão", "technique": "revisao-espacada" },
+    { "day": "segunda", "label": "Segunda", "focus": "Listening + Shadowing", "technique": "shadowing" },
+    { "day": "terca", "label": "Terça", "focus": "Reading + Resumo escrito", "technique": "anki-contexto" },
+    { "day": "quarta", "label": "Quarta", "focus": "Speaking", "technique": "transcricao-ativa" },
+    { "day": "quinta", "label": "Quinta", "focus": "Listening + Transcrição", "technique": "chunking" },
+    { "day": "sexta", "label": "Sexta", "focus": "Writing", "technique": "verbos-padrao" },
+    { "day": "sabado", "label": "Sábado", "focus": "Input Livre", "technique": "tema-ponte" }
+  ],
+  "focusOptions": [
+    "Listening + Shadowing",
+    "Reading + Resumo escrito",
+    "Speaking",
+    "Listening + Transcrição",
+    "Writing",
+    "Input Livre",
+    "Revisão"
+  ],
+  "durations": {
+    "15": {
+      "minutes": 15,
+      "note": "Versão enxuta — não existe no cronograma original da skill, adicionada só pro app pra caber num intervalo curto.",
+      "blocks": [
+        {
+          "id": "b1",
+          "label": "Bloco 1 — Input",
+          "minutes": 10,
+          "type": "content",
+          "skill": "listening-reading",
+          "instruction": "1 vídeo curto ou trecho de leitura, com atenção ativa."
+        },
+        {
+          "id": "b2",
+          "label": "Bloco 2 — Vocabulário",
+          "minutes": 5,
+          "type": "vocab",
+          "count": [3, 5],
+          "instruction": "3–5 palavras novas em contexto (Anki)."
+        }
+      ]
+    },
+    "30": {
+      "minutes": 30,
+      "blocks": [
+        {
+          "id": "b1",
+          "label": "Bloco 1 — Listening / Reading",
+          "minutes": 15,
+          "type": "content",
+          "skill": "listening-reading",
+          "instruction": "1 vídeo curto ou artigo com atenção ativa."
+        },
+        {
+          "id": "b2",
+          "label": "Bloco 2 — Writing / Speaking",
+          "minutes": 10,
+          "type": "output",
+          "instruction": "3–5 frases escritas ou 1 min de áudio gravado sobre o conteúdo do bloco 1."
+        },
+        {
+          "id": "b3",
+          "label": "Bloco 3 — Vocabulário",
+          "minutes": 5,
+          "type": "vocab",
+          "count": [5, 10],
+          "instruction": "5–10 palavras novas em contexto (Anki)."
+        }
+      ]
+    },
+    "45": {
+      "minutes": 45,
+      "blocks": [
+        {
+          "id": "b1",
+          "label": "Bloco 1 — Input",
+          "minutes": 20,
+          "type": "content",
+          "skill": "listening",
+          "instruction": "Vídeo médio com Language Reactor ou legenda em inglês."
+        },
+        {
+          "id": "b2",
+          "label": "Bloco 2 — Shadowing",
+          "minutes": 10,
+          "type": "shadowing-practice",
+          "instruction": "2 min do conteúdo assistido no bloco 1, repetido em voz alta e gravado."
+        },
+        {
+          "id": "b3",
+          "label": "Bloco 3 — Output",
+          "minutes": 10,
+          "type": "output",
+          "instruction": "Parágrafo de 5–8 frases sobre o tema do vídeo."
+        },
+        {
+          "id": "b4",
+          "label": "Bloco 4 — Vocabulário",
+          "minutes": 5,
+          "type": "vocab",
+          "count": [8, 12],
+          "instruction": "8–12 expressões no Anki com frase de contexto."
+        }
+      ]
+    },
+    "60": {
+      "minutes": 60,
+      "blocks": [
+        {
+          "id": "b1",
+          "label": "Bloco 1 — Input principal",
+          "minutes": 20,
+          "type": "content",
+          "skill": "listening",
+          "instruction": "Episódio completo com legenda em inglês."
+        },
+        {
+          "id": "b2",
+          "label": "Bloco 2 — Shadowing",
+          "minutes": 10,
+          "type": "shadowing-practice",
+          "instruction": "3 min do conteúdo do bloco 1, gravado e comparado com o original."
+        },
+        {
+          "id": "b3",
+          "label": "Bloco 3 — Reading",
+          "minutes": 10,
+          "type": "content",
+          "skill": "reading",
+          "instruction": "Artigo curto pra leitura ativa."
+        },
+        {
+          "id": "b4",
+          "label": "Bloco 4 — Output",
+          "minutes": 12,
+          "type": "output",
+          "instruction": "Texto de 8–12 frases + 2 min gravado falando sobre o tema."
+        },
+        {
+          "id": "b5",
+          "label": "Bloco 5 — Vocabulário",
+          "minutes": 8,
+          "type": "vocab",
+          "count": [10, 15],
+          "instruction": "Revisão do deck Anki + 10–15 expressões novas."
+        }
+      ]
+    }
+  }
+}

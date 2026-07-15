@@ -1,0 +1,236 @@
+{
+  "categories": [
+    { "id": "setups-tech", "label": "Setups & Tech" },
+    { "id": "arte-craft", "label": "Arte & Craft" },
+    { "id": "investigativo-misterio", "label": "Investigativo & Mistério" },
+    { "id": "ingles-aprendizado", "label": "Inglês & Aprendizado" },
+    { "id": "talks", "label": "Talks" },
+    { "id": "design-tech", "label": "Design & Tech" },
+    { "id": "estranho-investigativo", "label": "Estranho & Investigativo" }
+  ],
+  "items": [
+    {
+      "id": "mkbhd",
+      "name": "MKBHD",
+      "category": "setups-tech",
+      "type": "video",
+      "skills": ["listening", "shadowing"],
+      "difficulty": "média-avançada",
+      "description": "Inglês americano limpo, dicção impecável. Ótimo pra shadowing."
+    },
+    {
+      "id": "optimum-tech",
+      "name": "Optimum Tech",
+      "category": "setups-tech",
+      "type": "video",
+      "skills": ["listening"],
+      "difficulty": "média",
+      "description": "Periféricos e setups. Vocabulário técnico."
+    },
+    {
+      "id": "default-gaming",
+      "name": "Default Gaming",
+      "category": "setups-tech",
+      "type": "video",
+      "skills": ["listening"],
+      "difficulty": "fácil-média",
+      "description": "Setup tours e battlestations. Ritmo acessível."
+    },
+    {
+      "id": "astrobackyard",
+      "name": "Astrobackyard",
+      "category": "setups-tech",
+      "type": "video",
+      "skills": ["listening"],
+      "difficulty": "fácil",
+      "description": "Astrofotografia e telescópios. Narração calma, ótima pra shadowing."
+    },
+    {
+      "id": "nerdforge",
+      "name": "Nerdforge",
+      "category": "arte-craft",
+      "type": "video",
+      "skills": ["listening", "shadowing"],
+      "difficulty": "fácil-média",
+      "description": "Artesanato e arte criativa. Sotaque norueguês leve, fala clara. Prioridade alta pra shadowing."
+    },
+    {
+      "id": "bobby-duke-arts",
+      "name": "Bobby Duke Arts",
+      "category": "arte-craft",
+      "type": "video",
+      "skills": ["listening", "shadowing"],
+      "difficulty": "avançada",
+      "description": "Humor + artesanato absurdo. Fala rápida e informal. Nível avançado."
+    },
+    {
+      "id": "lemmino",
+      "name": "LEMMiNO",
+      "category": "investigativo-misterio",
+      "type": "video",
+      "skills": ["listening", "shadowing"],
+      "difficulty": "fácil",
+      "description": "Documentários investigativos. Narração lenta e elegante. Melhor canal pra começar shadowing."
+    },
+    {
+      "id": "blameitonjorge",
+      "name": "Blameitonjorge",
+      "category": "investigativo-misterio",
+      "type": "video",
+      "skills": ["listening"],
+      "difficulty": "média",
+      "description": "Icebergs de cultura pop, lendas urbanas. Vocabulário de mistério e narrativa."
+    },
+    {
+      "id": "bright-sun-films",
+      "name": "Bright Sun Films",
+      "category": "investigativo-misterio",
+      "type": "video",
+      "skills": ["listening", "shadowing"],
+      "difficulty": "média",
+      "description": "Exploração de locais abandonados. Narração descritiva."
+    },
+    {
+      "id": "coffeehouse-crime",
+      "name": "Coffeehouse Crime",
+      "category": "investigativo-misterio",
+      "type": "video",
+      "skills": ["listening"],
+      "difficulty": "fácil",
+      "description": "True crime em ritmo conversacional. Muito acessível."
+    },
+    {
+      "id": "atrocity-guide",
+      "name": "Atrocity Guide",
+      "category": "investigativo-misterio",
+      "type": "video",
+      "skills": ["listening"],
+      "difficulty": "avançada",
+      "description": "Subculturas e fenômenos obscuros. Vocabulário sofisticado."
+    },
+    {
+      "id": "english-with-james",
+      "name": "English With James",
+      "category": "ingles-aprendizado",
+      "type": "video",
+      "skills": ["listening"],
+      "difficulty": "média",
+      "description": "Gramática e expressões. Usar como referência pontual, não como fonte principal."
+    },
+    {
+      "id": "news-in-levels",
+      "name": "News in Levels",
+      "category": "ingles-aprendizado",
+      "type": "video",
+      "skills": ["listening", "reading", "shadowing"],
+      "difficulty": "fácil-média",
+      "description": "Notícias em 3 níveis de dificuldade. Ideal pra shadowing progressivo."
+    },
+    {
+      "id": "ted-talks",
+      "name": "TED Talks",
+      "category": "talks",
+      "type": "video",
+      "skills": ["listening", "shadowing"],
+      "difficulty": "média",
+      "description": "Apresentações de 10–20 min. Sotaques variados. Bom pra treinar compreensão de diferentes falantes."
+    },
+    {
+      "id": "corridor-crew",
+      "name": "Corridor Crew",
+      "category": "design-tech",
+      "type": "video",
+      "skills": ["listening"],
+      "difficulty": "média",
+      "description": "VFX e cinema. Linguagem técnica + informal."
+    },
+    {
+      "id": "ux-collective",
+      "name": "UX Collective",
+      "category": "design-tech",
+      "type": "article",
+      "skills": ["reading"],
+      "difficulty": "fácil-média",
+      "description": "uxdesign.cc — artigos de design, vocabulário do trabalho. Acessível.",
+      "url": "https://uxdesign.cc"
+    },
+    {
+      "id": "doc-cc",
+      "name": "doc.cc",
+      "category": "design-tech",
+      "type": "article",
+      "skills": ["reading"],
+      "difficulty": "avançada",
+      "description": "Artigos longos sobre design, arte e cultura.",
+      "url": "https://doc.cc"
+    },
+    {
+      "id": "dense-discovery",
+      "name": "Dense Discovery",
+      "category": "design-tech",
+      "type": "article",
+      "skills": ["reading"],
+      "difficulty": "média",
+      "description": "Newsletter semanal de design e cultura.",
+      "url": "https://densediscovery.com"
+    },
+    {
+      "id": "sidebar-io",
+      "name": "Sidebar.io",
+      "category": "design-tech",
+      "type": "article",
+      "skills": ["reading"],
+      "difficulty": "fácil",
+      "description": "5 links de design por dia. Ótimo pra leitura rápida.",
+      "url": "https://sidebar.io"
+    },
+    {
+      "id": "its-nice-that",
+      "name": "It's Nice That",
+      "category": "design-tech",
+      "type": "article",
+      "skills": ["reading"],
+      "difficulty": "fácil-média",
+      "description": "Arte e cultura visual. Textos curtos.",
+      "url": "https://itsnicethat.com"
+    },
+    {
+      "id": "atlas-obscura",
+      "name": "Atlas Obscura",
+      "category": "estranho-investigativo",
+      "type": "article",
+      "skills": ["reading"],
+      "difficulty": "média",
+      "description": "Lugares estranhos e histórias esquecidas. Escrita narrativa.",
+      "url": "https://atlasobscura.com"
+    },
+    {
+      "id": "the-lineup",
+      "name": "The Lineup",
+      "category": "estranho-investigativo",
+      "type": "article",
+      "skills": ["reading"],
+      "difficulty": "média-avançada",
+      "description": "True crime e horror. Leitura mais longa.",
+      "url": "https://the-line-up.com"
+    },
+    {
+      "id": "r-unsolvedmysteries",
+      "name": "r/UnsolvedMysteries",
+      "category": "estranho-investigativo",
+      "type": "reddit",
+      "skills": ["reading"],
+      "difficulty": "média",
+      "description": "Inglês espontâneo de comentários reais."
+    }
+  ],
+  "shadowingOrder": [
+    "LEMMiNO",
+    "News in Levels (nível 1→2)",
+    "Nerdforge",
+    "TED Talks",
+    "Bright Sun Films",
+    "MKBHD",
+    "Bobby Duke Arts"
+  ]
+}

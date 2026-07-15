@@ -1,0 +1,93 @@
+[
+  {
+    "id": "shadowing",
+    "name": "Shadowing",
+    "skill": "Speaking / Pronúncia",
+    "whenToUse": "Segunda (foco), qualquer dia no bloco de 45/60 min",
+    "steps": [
+      "Escolha 1 minuto de um vídeo (começa com LEMMiNO ou Nerdforge)",
+      "Ouça uma vez inteira sem parar",
+      "Pause e repita em voz alta — imite ritmo, pausas e entonação, não só as palavras",
+      "Grave o próprio áudio",
+      "Reouça e compare com o original",
+      "Repita o mesmo trecho no dia seguinte até soar natural antes de avançar"
+    ],
+    "example": "\"At the edge of the universe…\" — pause — repita tentando capturar o ritmo, não só as palavras."
+  },
+  {
+    "id": "chunking",
+    "name": "Chunking de frases",
+    "skill": "Vocabulário / Fluência",
+    "whenToUse": "Quinta",
+    "steps": [
+      "Em vez de memorizar palavras soltas, aprenda blocos completos como aparecem na fala real",
+      "O cérebro armazena e recupera blocos muito mais rápido do que palavras individuais",
+      "Quando encontrar uma expressão nova, salve a frase inteira no Anki, não só a palavra"
+    ],
+    "example": "Não: \"make\" + \"decision\" · Sim: \"I need to make a decision about…\" / \"it's a tough call, but…\""
+  },
+  {
+    "id": "anki-contexto",
+    "name": "Anki com contexto",
+    "skill": "Vocabulário",
+    "whenToUse": "Terça, e sempre ao criar cards novos",
+    "steps": [
+      "Cada card deve ter a palavra dentro de uma frase tirada do contexto onde você a encontrou",
+      "Frente: frase com a palavra em lacuna",
+      "Verso: a palavra + tradução + áudio se possível",
+      "Nunca crie cards com palavras soltas"
+    ],
+    "example": "Frente: \"The narrator's voice felt _______ — slow and deliberate.\" · Verso: haunting — que assombra, que fica na memória"
+  },
+  {
+    "id": "tema-ponte",
+    "name": "Tema Ponte",
+    "skill": "Listening / Compreensão",
+    "whenToUse": "Sábado (input livre), ou sempre que quiser usar canais em PT como entrada",
+    "steps": [
+      "Assiste um vídeo em português sobre um tema que você já conhece",
+      "Busca o mesmo tema em inglês (YouTube, Reddit, Wikipedia, The Lineup)",
+      "O contexto já está no cérebro → a carga cognitiva cai → sobra energia pra processar o idioma"
+    ],
+    "example": "Ossos Perdidos cobre um caso → busca o mesmo caso no Coffeehouse Crime ou r/UnsolvedMysteries"
+  },
+  {
+    "id": "transcricao-ativa",
+    "name": "Transcrição ativa",
+    "skill": "Listening / Compreensão",
+    "whenToUse": "Quarta ou Quinta",
+    "steps": [
+      "Escolha 2–3 minutos de um vídeo sem ativar legenda",
+      "Ouça e escreva tudo que conseguir entender",
+      "Ouça de novo e preencha as lacunas",
+      "Confira com a legenda automática do YouTube",
+      "Identifique onde seu listening falhou — essa é a lacuna real"
+    ],
+    "example": "Melhor com vídeos que você já assistiu antes — o contexto ajuda a calibrar o ouvido."
+  },
+  {
+    "id": "verbos-padrao",
+    "name": "Verbos em padrão (Phrasal Verbs)",
+    "skill": "Vocabulário / Gramática",
+    "whenToUse": "Sexta",
+    "steps": [
+      "Quando encontrar um verbo novo, não memorize só ele",
+      "Aprenda o padrão completo: verbo + preposição + contexto de uso",
+      "Verbos em inglês mudam de sentido radicalmente com a preposição"
+    ],
+    "example": "look at — olhar para · look into — investigar · look up — pesquisar · look out for — ficar de olho em"
+  },
+  {
+    "id": "revisao-espacada",
+    "name": "Revisão espaçada (SRS)",
+    "skill": "Vocabulário / Retenção",
+    "whenToUse": "Domingo (revisão), e sempre ao usar o Anki",
+    "steps": [
+      "Revisar no momento certo consolida a memória de longo prazo",
+      "Use o Anki com a configuração padrão de intervalos — o algoritmo sabe quando revisar",
+      "No domingo: revise o deck completo da semana antes de adicionar cards novos",
+      "Não tente memorizar tudo de uma vez — a revisão distribuída é o que funciona"
+    ],
+    "example": "Revise o deck completo antes de adicionar cards novos no domingo."
+  }
+]
