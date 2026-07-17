@@ -90,7 +90,15 @@ Mensagem de drop / overlay   → --fs-base (20px)
 --accent-dim:  rgba(214,161,214, 0.10)
 
 --danger:      #f87171   /* erros, ações destrutivas             */
+
+--level-easy:   #86D99A  /* nível de dificuldade — iniciante     */
+--level-medium: #E8A552  /* nível de dificuldade — médio         */
+--level-hard:   #C56BC2  /* nível de dificuldade — avançado      */
 ```
+
+> `--level-*` é específico do Vocca (indicador de dificuldade das fontes de
+> conteúdo em `/fontes`) — não faz parte do set original compartilhado com
+> Cenna/Prensa.
 
 ---
 

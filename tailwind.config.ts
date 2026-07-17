@@ -21,6 +21,9 @@ const config: Config = {
         accent: "#D6A1D6",
         "accent-hover": "#e0b8e0",
         danger: "#f87171",
+        "level-easy": "#86D99A",
+        "level-medium": "#E8A552",
+        "level-hard": "#C56BC2",
       },
       fontSize: {
         "2xs": ["12px", "20px"],

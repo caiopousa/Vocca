@@ -4,7 +4,7 @@ const gochiHand = Gochi_Hand({ weight: "400", subsets: ["latin"] });
 
 export default function Footer() {
   return (
-    <footer className="border-t border-border-soft mt-12">
+    <footer className="print:hidden border-t border-border-soft mt-12">
       <div className="max-w-3xl mx-auto px-4 py-8 flex flex-col gap-6">
         <div>
           <p className="text-2xs uppercase tracking-[0.08em] text-text-muted font-semibold mb-2">

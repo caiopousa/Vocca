@@ -64,6 +64,24 @@
       "description": "Humor + artesanato absurdo. Fala rápida e informal. Nível avançado."
     },
     {
+      "id": "adam-savage-tested",
+      "name": "Adam Savage's Tested",
+      "category": "arte-craft",
+      "type": "video",
+      "skills": ["listening", "shadowing"],
+      "difficulty": "média",
+      "description": "Réplicas de props, testes de ferramentas e projetos 'one day build'. Fala animada e bem articulada — ex-apresentador do Mythbusters."
+    },
+    {
+      "id": "sisyphus55",
+      "name": "Sisyphus55",
+      "category": "arte-craft",
+      "type": "video",
+      "skills": ["listening"],
+      "difficulty": "fácil-média",
+      "description": "Fotografia de paisagem, edição e vida ao ar livre. Narração calma em tom de vlog, boa pra ouvir sem pressa."
+    },
+    {
       "id": "lemmino",
       "name": "LEMMiNO",
       "category": "investigativo-misterio",
@@ -133,7 +151,7 @@
       "type": "video",
       "skills": ["listening", "shadowing"],
       "difficulty": "média",
-      "description": "Apresentações de 10–20 min. Sotaques variados. Bom pra treinar compreensão de diferentes falantes."
+      "description": "Palestras de 10–20 min, motivacionais e reflexivas. Sotaques variados — bom pra treinar compreensão de diferentes falantes."
     },
     {
       "id": "corridor-crew",

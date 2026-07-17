@@ -21,14 +21,22 @@ export function loadDuration(): string | null {
   return localStorage.getItem(KEYS.duration);
 }
 
-export function saveFocus(focus: string) {
+export function saveFocus(focus: string[]) {
   if (!isBrowser()) return;
-  localStorage.setItem(KEYS.focus, focus);
+  localStorage.setItem(KEYS.focus, JSON.stringify(focus));
 }
 
-export function loadFocus(): string | null {
+export function loadFocus(): string[] | null {
   if (!isBrowser()) return null;
-  return localStorage.getItem(KEYS.focus);
+  const raw = localStorage.getItem(KEYS.focus);
+  if (!raw) return null;
+  try {
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [parsed];
+  } catch {
+    // formato antigo (string simples salva antes do multi-select)
+    return [raw];
+  }
 }
 
 export function saveSession(session: GeneratedSession) {

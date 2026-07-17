@@ -88,7 +88,7 @@ export interface GeneratedBlock {
 
 export interface GeneratedSession {
   duration: "15" | "30" | "45" | "60";
-  focus: string;
+  focus: string[];
   techniqueId: string;
   blocks: GeneratedBlock[];
   vocab: VocabTerm[];

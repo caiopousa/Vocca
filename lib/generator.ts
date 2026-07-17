@@ -4,6 +4,7 @@ import techniquesDataRaw from "@/data/techniques.json";
 import bridgeDataRaw from "@/data/bridge.json";
 import vocabDataRaw from "@/data/vocab.json";
 import vocabGeneralDataRaw from "@/data/vocab-general.json";
+import vocabEssentialsDataRaw from "@/data/vocab-essentials.json";
 import type {
   ScheduleData,
   SourcesData,
@@ -22,6 +23,7 @@ export const techniquesData = techniquesDataRaw as Technique[];
 export const bridgeData = bridgeDataRaw as BridgePair[];
 export const vocabData = vocabDataRaw as VocabTerm[];
 export const vocabGeneralData = vocabGeneralDataRaw as VocabTerm[];
+export const vocabEssentialsData = vocabEssentialsDataRaw as VocabTerm[];
 
 const TEMA_PONTE_FOCUS = "Input Livre";
 
@@ -94,12 +96,12 @@ export function generateVocabPool(count: number): VocabTerm[] {
 
 export function generateSession(
   duration: "15" | "30" | "45" | "60",
-  focus: string,
+  focus: string[],
   recentTechniqueIds: string[]
 ): GeneratedSession {
   const durationDef = scheduleData.durations[duration];
   const technique = pickTechnique(recentTechniqueIds);
-  const isBridgeDay = focus === TEMA_PONTE_FOCUS;
+  const isBridgeDay = focus.includes(TEMA_PONTE_FOCUS);
 
   const usedSourceIds = new Set<string>();
   let lastContentBlock: GeneratedBlock | null = null;
